@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HouseData｜預售屋逐戶成交價</title>
-<meta name="description" content="用內政部實價登錄整理每一個預售建案、每一戶的成交價：各戶別單價、樓層價差、車位價格，以及哪些戶還沒出現在實價登錄。">
+<title>HouseData｜新竹預售屋實價登錄比較</title>
+<meta name="description" content="用內政部實價登錄比較新竹市在售預售屋：依預算、坪數、房型、學區、離火車站距離找建案，以及每個建案各戶別的成交價。">
 <link rel="canonical" href="https://housedata.tw/">
 <meta property="og:site_name" content="HouseData">
 <style>
@@ -15,18 +15,86 @@ h1{font-size:1.6rem;line-height:1.35;margin:.2em 0 .4em}h2{font-size:1.2rem;marg
 .scroll{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;width:100%;font-size:.88rem;font-variant-numeric:tabular-nums}
 th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap}thead th{background:var(--soft);font-weight:600}
 th:first-child,td:first-child{text-align:left}th small{display:block;font-weight:400;color:var(--muted);font-size:.75rem}
+td.l,th.l{text-align:left;white-space:normal}
 tr.none td,tr.none th{color:var(--muted);text-align:left}
 .grid td,.grid th{text-align:center;padding:5px 4px;min-width:42px}.grid td{background:rgba(31,95,191,calc(.08 + var(--k,0)*.6));color:var(--ink)}
 .grid td.none{background:none;color:#b5bac4}
 .kv th{width:7em;text-align:left;font-weight:600;color:var(--muted)}.kv td{text-align:left;white-space:normal}
 footer{margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
- ul.list{list-style:none;padding:0} ul.list li{padding:12px 0;border-bottom:1px solid var(--line)} ul.list p{margin:4px 0 0;color:var(--muted);font-size:.9rem}</style>
+ ul.list{list-style:none;padding:0} ul.list li{padding:12px 0;border-bottom:1px solid var(--line)} ul.list p{margin:4px 0 0;color:var(--muted);font-size:.9rem} ul.cols{columns:2;padding-left:1.2em;font-size:.92rem}</style>
 </head><body><main>
-<h1>HouseData：預售屋逐戶成交價</h1>
-<p>把內政部實價登錄的預售屋成交，整理到「每一戶」：同一個建案裡各戶別差多少、高樓層貴多少、車位多少錢、哪些戶還沒出現在實價登錄。只整理公開資料，與建商、代銷沒有合作關係。</p>
-<h2>建案</h2>
+<h1>HouseData：新竹預售屋實價登錄比較</h1>
+<p>把內政部實價登錄的預售屋成交整理成買方會問的問題：預算多少買得到三房、哪裡有大坪數、火車站和學區附近有哪些建案；每個建案也整理到各戶別的成交價。只整理公開資料，與建商、代銷沒有合作關係，排序不收費。</p>
+<h2>依需求找建案（新竹市）</h2>
 <ul class="list">
-<li><a href="/hsinchu/bofei/">鉑翡 逐戶成交價</a><p>新竹市東區預售屋「鉑翡」109 筆實價登錄逐戶整理：成交單價 69.0～83.7 萬/坪（中位數 79.1），含車位總價 2,036～2,938 萬。每一戶別的坪數、單價，以及哪些戶還沒出現在實價登錄。</p></li>
+<li><a href="/hsinchu/3-plus-1-bedroom/">新竹 3+1 房預售屋有哪些？坪數與價格比較</a><p>新竹市在售建案裡，591 房型標示有 3+1 房的有 8 個：學府首席 II、LUCE VIVA、大景首席、元方大哲首席、學府首席3、金弘天希、昌禾稑森、春福承曦。3+1 房的廣告坪數從 43.0 坪到 60.0 坪不等。</p></li>
+<li><a href="/hsinchu/4-bedroom/">新竹四房預售屋、新建案有哪些？四房坪數與總價</a><p>新竹市在售建案裡有四房的共 20 個，其中 18 個已經有四房的實價登錄成交。四房坪數最大的是 春福水硯（69.9 坪），四房總價中位數最低的是 LUCE VIVA（1,782 萬）。</p></li>
+<li><a href="/hsinchu/best-selling/">新竹市哪些預售屋賣得最好？實價登錄成交筆數排行</a><p>以實價登錄筆數看，新竹市在售建案成交最多的是 春福承曦（234 筆）、富宇天雋（186 筆）、富宇仰睦（136 筆）、鉑翡（109 筆）、聚吉第（101 筆）。近一年成交最多的是 鉑翡（109 筆）。</p></li>
+<li><a href="/hsinchu/budget-3000/">新竹預算 3,000 萬左右的三房預售屋有哪些？</a><p>用實價登錄看，新竹市在售建案裡三房含車位總價落在 2,700～3,300 萬 的，有 14 個建案：鴻柏鴻序、印象丞裔、竹慶嶾見、元方大哲首席、富宇學森、春福承曦、昌傑玥玥、閎基鑲湧、昌昕森林首席、鴻藏 等 14 個。成交最多筆的是 鴻柏鴻序（10 筆，坪數 36.6～40.8 坪）。</p></li>
+<li><a href="/hsinchu/budget-3500/">新竹預算 3,500 萬可以買哪些三房預售屋？</a><p>用實價登錄看，新竹市在售建案裡三房含車位總價落在 3,200～3,800 萬 的，有 11 個建案：竹慶嶾見、富宇天雋、春福承曦、鴻萃、富宇首馥、元方大哲首席、金鋐.琢岳、昌昕森林首席、金弘天希、春福水硯 等 11 個。成交最多筆的是 竹慶嶾見（15 筆，坪數 35.9～35.9 坪）。</p></li>
+<li><a href="/hsinchu/budget-4000/">新竹預算 4,000 萬可以買哪些三房、四房預售屋？</a><p>用實價登錄看，新竹市在售建案裡三房、四房含車位總價落在 3,700～4,300 萬 的，有 7 個建案：富宇首馥、富宇天雋、印象丞裔、春福水硯、春福承曦、鴻萃、昌傑玥玥。成交最多筆的是 富宇首馥（14 筆，坪數 43.3～55.5 坪）。</p></li>
+<li><a href="/hsinchu/budget-under-2800/">新竹預算 2,800 萬以內的三房預售屋有哪些？</a><p>用實價登錄看，新竹市在售建案裡三房含車位總價落在 2,800 萬以內 的，有 35 個建案：閎基鑲湧、元幸福-大樓區、富源織璽、LUCE VIVA、文畫功邸、鴻善、大和邑容邑、駿皇濱麗、鴻柏鴻序、沺境 等 35 個。成交最多筆的是 閎基鑲湧（43 筆，坪數 26.2～38.7 坪）。</p></li>
+<li><a href="/hsinchu/cheapest-3-bedroom/">新竹市三房預售屋每坪單價比較：由低到高</a><p>新竹市三房預售屋每坪最便宜的是 LUCE VIVA（38.3 萬）、駿皇濱麗（40.0 萬）、元幸福-大樓區（45.4 萬）、大和邑容邑（48.5 萬）、延澄旭（48.9 萬）。單價低的多在北區、香山區；東區裡三房單價較低的是 聖淘沙（50.8）、學府首席 II（53.7）、城品駅（56.5）。</p></li>
+<li><a href="/hsinchu/downtown-not-guanpu/">新竹市區除了關埔，還有哪些預售屋？近期有成交的建案</a><p>關埔以外，新竹市東區、北區近 18 個月有成交的在售建案有 27 個，成交最多的是 鴻柏鴻序、富宇首馥、印象丞裔、LUCE VIVA、日光聚 等 27 個。這些建案單價中位數從 38.0 到 87.5 萬/坪。</p></li>
+<li><a href="/hsinchu/east-district-prices/">2026 新竹東區預售屋行情：在售建案實價登錄單價</a><p>新竹東區在售建案近 18 個月共 349 筆成交，單價中位數 71.9 萬/坪。各建案差很多：最高的是 合石AURA（87.5），最低的是 聖淘沙（49.7）。關埔一帶最貴，火車站、竹蓮、建華一帶較低。</p></li>
+<li><a href="/hsinchu/east-under-70/">新竹東區每坪 70 萬以下的預售屋有哪些？</a><p>新竹東區在售的 44 個建案裡，單價在 70 萬/坪以下的有 27 個。東區有實價登錄的建案，單價中位數從 49.7 到 87.5 萬/坪，關埔重劃區一帶多在 75 萬以上，70 萬以下的多在火車站、竹蓮、建華一帶。</p></li>
+<li><a href="/hsinchu/guanpu-vs-downtown/">新竹買三房：關埔和市區（火車站周邊）怎麼選？實價登錄比較</a><p>同樣買三房，關埔的單價中位數約 76.9 萬/坪，火車站周邊市區約 60.4 萬/坪，每坪差約 16.5 萬；三房坪數中位數關埔 44.3 坪、市區 41.2 坪，總價中位數關埔 3,558 萬、市區 2,478 萬。簡單說：關埔離竹科近、單價高；市區單價低、三房總價也低，但通勤竹科要比較久。</p></li>
+<li><a href="/hsinchu/high-parking-ratio/">新竹車位比高的預售屋：一戶想買兩個車位看這些</a><p>新竹市在售建案裡，車位比 1:1.3 以上的有 10 個，車位最多的是 星艦（1:3.88）、臻品天下（1:3）、春福水硯（1:1.83）。車位比越高，一戶買兩個車位的機會越大。</p></li>
+<li><a href="/hsinchu/jianhua-junior-high/">建華國中學區有哪些預售屋？（新竹市東區）</a><p>591 標示建華國中學區的在售建案有 9 個：春福承曦、富宇首馥、合石AURA、福砌3、新野大站、雲端·雲峰、東勢里棧、創薪SUITE 2、四季如豐。戶數最多的是 春福承曦（298 戶）。</p></li>
+<li><a href="/hsinchu/large-3-bedroom/">新竹大三房預售屋有哪些？三房 40 坪以上建案比較</a><p>新竹市在售建案裡，三房在 40 坪以上的有 20 個。實價登錄坪數最大的是春福水硯（65.2 坪）、金弘天希（48.2 坪）、春福承曦（45.7 坪）。同樣是三房，坪數大的總價也高，近 18 個月有成交的建案裡，三房總價中位數從 2,401 萬到 3,765 萬。</p></li>
+<li><a href="/hsinchu/large-community/">新竹大社區預售屋有哪些？100 戶以上建案與公設比較</a><p>新竹市在售建案裡，住家 100 戶以上的大社區有 12 個：春福承曦、富宇天雋、昌禾稑森、大景首席、富宇天闊、鉑翡、元幸福-大樓區、駿皇濱麗、富宇仰睦、富宇首馥、日光聚、聚吉第。公設項目最多的是 富宇天雋（12 項）。</p></li>
+<li><a href="/hsinchu/near-hospitals/">新竹醫院附近的新建案：國泰、臺大新竹分院 1 公里內</a><p>新竹市在售建案裡，離國泰醫院新竹分院或臺大新竹分院直線 1 公里內的有 31 個：沅朔曦月、豐華、印象丞裔、聚吉第、一隅、閎基建築-Le Coin、隱蒔上、巧寓、城品駅、白寅謫 等 31 個。家裡有長輩、需要常回診，或三代同住的家庭，可以從這份名單開始看。</p></li>
+<li><a href="/hsinchu/near-hsinchu-station/">新竹火車站附近有哪些新建案？1 公里內預售屋、新成屋</a><p>新竹火車站直線 1 公里內，目前在售的新建案有 13 個，最近的是 新野大站（0.12 公里）、城品駅（0.27 公里）、四季如豐（0.34 公里）、福砌3（0.35 公里）。其中戶數最多的是 春福承曦（298 戶）。</p></li>
+<li><a href="/hsinchu/near-station-3-bedroom/">新竹火車站附近的三房預售屋：坪數、總價比較</a><p>新竹火車站 1.5 公里內有三房的在售建案有 19 個。近 18 個月有三房成交的 7 個裡，三房坪數最大的是 春福承曦（45.7 坪），三房總價中位數最低的是 城品駅（2,328 萬）。</p></li>
+<li><a href="/hsinchu/zhulian-elementary/">竹蓮國小學區有哪些新建案？（新竹市東區）</a><p>591 標示竹蓮國小學區的在售建案有 6 個：春福承曦、富宇首馥、福砌3、新野大站、創薪SUITE 2、四季如豐。戶數最多的是 春福承曦（298 戶）。</p></li>
+</ul>
+<h2>建案成交價</h2>
+<ul class="cols">
+<li><a href="/hsinchu/luceviva/">LUCE VIVA（昌澂/LUCE VIVA） 成交價</a></li>
+<li><a href="/hsinchu/yuanxingfudalouqu/">元幸福-大樓區（元幸福） 成交價</a></li>
+<li><a href="/hsinchu/yuanfangdazheshouxi/">元方大哲首席（元方/大哲首席） 成交價</a></li>
+<li><a href="/hsinchu/chuangliai/">創礫AI 成交價</a></li>
+<li><a href="/hsinchu/chuangxinjiangzhiying/">創薪匠之瑛 成交價</a></li>
+<li><a href="/hsinchu/yinxiangchengyi/">印象丞裔 成交價</a></li>
+<li><a href="/hsinchu/yutaichengyi/">域泰澄邑 成交價</a></li>
+<li><a href="/hsinchu/dajingshouxi/">大景首席（元方/大景首席） 成交價</a></li>
+<li><a href="/hsinchu/xuefushouxiii/">學府首席 II（昌禾/學府首席Ⅱ） 成交價</a></li>
+<li><a href="/hsinchu/fuyuyangmu/">富宇仰睦（富宇-仰睦） 成交價</a></li>
+<li><a href="/hsinchu/fuyutiankuo/">富宇天闊（富宇-天闊） 成交價</a></li>
+<li><a href="/hsinchu/fuyutianjuan/">富宇天雋（富宇-天雋） 成交價</a></li>
+<li><a href="/hsinchu/fuyuxuesen/">富宇學森（富宇-學森） 成交價</a></li>
+<li><a href="/hsinchu/fuyushoufu/">富宇首馥（富宇-首馥） 成交價</a></li>
+<li><a href="/hsinchu/fuyuanzhixi/">富源織璽 成交價</a></li>
+<li><a href="/hsinchu/yuzai/">嶼在 成交價</a></li>
+<li><a href="/hsinchu/nianjing/">廿景 成交價</a></li>
+<li><a href="/hsinchu/wenhuagongdi/">文畫功邸 成交價</a></li>
+<li><a href="/hsinchu/riguangtianlang/">日光天朗 成交價</a></li>
+<li><a href="/hsinchu/riguangju/">日光聚 成交價</a></li>
+<li><a href="/hsinchu/changjieyueyue/">昌傑玥玥 成交價</a></li>
+<li><a href="/hsinchu/changxinsenlinshouxi/">昌昕森林首席（昌昕/森林首席） 成交價</a></li>
+<li><a href="/hsinchu/chunfuchengxi/">春福承曦 成交價</a></li>
+<li><a href="/hsinchu/chunfushuiyan/">春福水硯 成交價</a></li>
+<li><a href="/hsinchu/yuanshuoxiyue/">沅朔曦月 成交價</a></li>
+<li><a href="/hsinchu/haohansenpark/">浩瀚森PARK 成交價</a></li>
+<li><a href="/hsinchu/wangqiaojiaziyuan/">王喬甲子園（甲子園） 成交價</a></li>
+<li><a href="/hsinchu/fuqi3/">福砌3 成交價</a></li>
+<li><a href="/hsinchu/kejizhixin/">科技之心 成交價</a></li>
+<li><a href="/hsinchu/zhuqingyinjian/">竹慶嶾見（竹慶?見） 成交價</a></li>
+<li><a href="/hsinchu/zhuqingjincheng/">竹慶金城 成交價</a></li>
+<li><a href="/hsinchu/jujidi/">聚吉第 成交價</a></li>
+<li><a href="/hsinchu/fenghua/">豐華 成交價</a></li>
+<li><a href="/hsinchu/jinhongtianxi/">金弘天希 成交價</a></li>
+<li><a href="/hsinchu/jinhongzuoyue/">金鋐.琢岳 成交價</a></li>
+<li><a href="/hsinchu/bofei/">鉑翡 成交價</a></li>
+<li><a href="/hsinchu/xinshenglexin/">鑫陞砳昕（砳昕） 成交價</a></li>
+<li><a href="/hsinchu/hongjijianzhulecoin/">閎基建築-Le Coin（Le Coin） 成交價</a></li>
+<li><a href="/hsinchu/hongjixiangyong/">閎基鑲湧（鑲湧） 成交價</a></li>
+<li><a href="/hsinchu/junhuangbinli/">駿皇濱麗 成交價</a></li>
+<li><a href="/hsinchu/hongshang/">鴻上 成交價</a></li>
+<li><a href="/hsinchu/hongshan/">鴻善 成交價</a></li>
+<li><a href="/hsinchu/hongbaihongxu/">鴻柏鴻序（鴻序） 成交價</a></li>
+<li><a href="/hsinchu/hongcui/">鴻萃 成交價</a></li>
+<li><a href="/hsinchu/hongcang/">鴻藏 成交價</a></li>
 </ul>
 <footer>HouseData・更新：2026-12-10</footer>
 </main></body></html>
